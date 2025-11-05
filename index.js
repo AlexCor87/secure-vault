@@ -1,4 +1,4 @@
-const code1 = 20 - 10;
+const code1 = 7 + 3;
 console.log(code1);
 const code2 = (402 - 2) / 10;
 console.log(code2);
