@@ -1,0 +1,12 @@
+const code1 = 20 - 10;
+console.log(code1);
+const code2 = (402 - 2) / 10;
+console.log(code2);
+const code3 = 30 + (19 % 10);
+console.log(code3);
+const message = `The vault has been seecured. The combination is:`;
+const codeA = code1 + `-` + code2 + `-` + code3;
+const codeB = `${code1}-${code2}-${code3}`;
+console.log(message);
+console.log(codeA);
+console.log(codeB);
